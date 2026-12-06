@@ -1,0 +1,38 @@
+MEDIRENT DESK
+Group 5 | Company | Equipment Rental Management
+
+OPEN THE DEMO ON WINDOWS
+1. Download the ZIP file to your computer.
+2. Open File Explorer and go to Downloads.
+3. Right-click medirent-desk-v2.zip and choose "Extract All..."
+   Click "Extract". Do not open the app from inside the ZIP.
+4. Open the extracted folder. If you see another folder named
+   medirent-desk-v2, open it too.
+5. Double-click index.html. It opens in your web browser.
+   If needed, right-click index.html and choose Open with > Chrome or Edge.
+   Windows may show the file as just "index" and hide the .html ending.
+6. Keep index.html, the equipment folder, and the portraits folder
+   together so that the images load.
+
+TRY THIS IN THE PRESENTATION
+1. Find Jamie Cruz from Harborview Nursing School under Overdue returns.
+2. Click Return reminder. Jamie's profile shows two late rentals,
+   and one draft names both items. No email is sent.
+3. Close the profile. Click View item for BP-001 and then Return.
+   As rental company staff, record it as "Missing accessories".
+4. Use the Needs inspection tile. The monitor cannot be rented out
+   while it is held. Open Clear inspection and mark it ready to rent.
+5. Search for BP-001 and rent it out to a borrower. Check Activity history
+   to see the return, inspection clearance, and new rental.
+
+The app runs on one computer, without a server, account, or internet.
+It contains sample records only. It does not store patient information
+or send email. Changes are saved in the same browser and file location
+if browser storage is enabled. Reset restores the sample records.
+Before you present, use Reset so the demo starts with the same examples.
+
+FINDING EQUIPMENT
+The demo includes 48 assets, each with its own illustration. Use Category
+to narrow the list to Vitals, Simulation, Mobility, or Ward practice.
+You can combine Category with search and the Status filter. The summary
+tiles apply their status across the full inventory.
